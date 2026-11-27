@@ -1,6 +1,6 @@
 # hOi
 
-im dorpxp and i liek coding and tallking to computah to make ship >:)
+im dorpxp and i liek coding and tallking to computah to make stuf >:)
 
 ## me like
 
